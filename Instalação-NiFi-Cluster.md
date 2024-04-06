@@ -101,4 +101,4 @@ Here's a concise guide on how to install a NiFi cluster with LDAP access:
     nifi.kerberos.krb5.file=/etc/krb5.conf
     ```
 
-This guide provides step-by-step instructions for installing a NiFi cluster with LDAP access.
+This guide provides step-by-step instructions for installing a NiFi cluster.
